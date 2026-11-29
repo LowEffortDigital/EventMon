@@ -7,7 +7,7 @@
 
 ## 1. Local-First Log & Diagnostic Inspection
 
-**EventMon** (formerly *EventViewer*) is a native macOS system log, unified event, and diagnostic crash report viewer engineered in Swift 6 and AppKit. All system logs (`OSLogStore`, `/usr/bin/log`, `/var/log/system.log`, and `DiagnosticReports`) are read, parsed, filtered, and correlated **100% locally on your Mac**.
+**EventMon** (formerly *EventMon*) is a native macOS system log, unified event, and diagnostic crash report viewer engineered in Swift 6 and AppKit. All system logs (`OSLogStore`, `/usr/bin/log`, `/var/log/system.log`, and `DiagnosticReports`) are read, parsed, filtered, and correlated **100% locally on your Mac**.
 
 EventMon **never** transmits your system log messages, crash reports, process names, usernames, file paths, or diagnostic payloads to any external server.
 

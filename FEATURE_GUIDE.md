@@ -1,6 +1,6 @@
 # EventMon v2.0 — Comprehensive Feature Guide
 
-**EventMon** (formerly *EventViewer*) is a native Swift 6 / AppKit / SwiftUI macOS diagnostic console and desktop HUD suite developed by **Low Effort Design Studios**. It combines the familiar workflow of **Windows Event Viewer** with **macOS Unified Logging (`OSLog`)**, a **3-Column Interactive Event Flow Map**, **Diagnostic Crash Report Inspection**, and **Liquid Glass Desktop HUD Widgets**.
+**EventMon** (formerly *EventMon*) is a native Swift 6 / AppKit / SwiftUI macOS diagnostic console and desktop HUD suite developed by **Low Effort Design Studios**. It combines the familiar workflow of **Windows Event Viewer** with **macOS Unified Logging (`OSLog`)**, a **3-Column Interactive Event Flow Map**, **Diagnostic Crash Report Inspection**, and **Liquid Glass Desktop HUD Widgets**.
 
 ---
 
@@ -45,4 +45,4 @@
 
 Settings → Custom Widgets → Widget Gallery shows six sample previews. Select a preview and Add Widget, then configure its scope, summary, graph and scale. Existing custom HUDs remain Classic; built-in HUD layouts are unchanged. Cards summarize timestamped events retained in the selected buffer, with 60 intervals at the sampling cadence. The eight graph forms include severity composition and paired error/warning rates; adaptive/fixed domains do not alter alert thresholds. An empty target never silently switches to the global stream.
 
-![EventViewer native Card previews — sample data](docs/screenshots/06_Widget_Cards.png)
+![EventMon native Card previews — sample data](docs/screenshots/06_Widget_Cards.png)
