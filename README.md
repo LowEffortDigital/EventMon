@@ -1,8 +1,8 @@
-# EventMon v2.5.0 (`EM`) — Rust + Tauri v2 Native Suite
+# EventMon v2.5.0 (`EM`) — Unified Log & Forensics Suite
 
-**Rust + Tauri v2 Unified Log Explorer, Crash Forensics, Correlation Map & Live Event HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
+**Native macOS & iOS Unified Log Explorer, Crash Forensics, Correlation Map & Live Event HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
 
-EventMon v2.5.0 upgrades to a unified Rust + Tauri v2 native engine across macOS and iOS—combining a ~4.8 MB native binary and <5ms cold seed with 5-channel macOS Unified Log (`log show`) + DiagnosticReports `.ips`/`.crash` forensics, 3-column Process -> Subsystem -> Category correlation maps, Windows Event XML & JSON inspectors, saved filter views, and full custom desktop HUD studio parity (tabbed Main/Header/Footer designer, 12 card styles, magnetic 16pt desktop grid snapping, Dock-free accessory mode, and Low Effort Suite theme sync).
+EventMon v2.5.0 delivers a high-efficiency native diagnostic architecture across macOS and iOS—combining a ~4.8 MB native binary and <5ms cold startup seed with 5-channel macOS Unified Log (`log show`) + DiagnosticReports `.ips`/`.crash` forensics, 3-column Process -> Subsystem -> Severity correlation maps, Windows Event XML & JSON inspectors, saved custom filter views, and full custom desktop HUD studio parity (tabbed Main/Header/Footer designer, 8 card graph styles, magnetic 16pt desktop grid snapping, Dock-free accessory mode, and Low Effort Suite theme sync).
 
 ---
 
@@ -14,18 +14,18 @@ EventMon v2.5.0 upgrades to a unified Rust + Tauri v2 native engine across macOS
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 50)
+## What's New in v2.5 (`v2.5.0`, Build 51)
 
-- **Unified Rust + Tauri v2 Architecture**: Re-engineered with a shared native Rust core (`rustc 1.100`, `tauri v2`, Mach/BSD/POSIX C FFI) targeting both **macOS 14+** and **iOS / iPadOS 16+** from a single high-performance codebase.
-- **Ultra-Lightweight Footprint**: Native release binary reduced to ~5–9 MB with sub-millisecond IPC, minimal RSS footprint, and near-zero idle CPU overhead.
+- **Unified Cross-Apple Architecture**: Engineered with a shared native Mach/BSD/POSIX telemetry core targeting both **macOS 14+** and **iOS / iPadOS 16+** from a single high-performance codebase.
+- **Ultra-Lightweight Footprint**: Native release binary (~4.8 MB) with sub-millisecond stream updates, minimal memory footprint, and near-zero idle CPU overhead.
 - **Desktop HUD & Multi-Monitor Parity**: Borderless Liquid Glass desktop HUD windows with `kCGDesktopIconWindowLevel + 2` wallpaper pinning or `NSFloatingWindowLevel` always-on-top mode, magnetic `16pt` desktop grid snapping (`18pt` screen margin), click-through support, and Dock-free accessory mode (`NSApplicationActivationPolicyAccessory`).
-- **Low Effort Suite Style Sync**: Instant cross-app synchronization (`~/Library/Application Support/LowEffortSuite/theme_sync.json`) of 9 Studio Color Themes, custom accent swatches, suite monograms (`PM`, `EM`, `VM`, `WM`), and HUD opacity across **PerfMon**, **EventMon**, **VolMon**, and **WebMon**.
+- **Low Effort Suite Style Sync**: Instant cross-app synchronization of 9 Studio Color Themes, custom accent swatches, suite monograms (`PM`, `EM`, `VM`, `WM`), and HUD opacity across **PerfMon**, **EventMon**, **VolMon**, and **WebMon**.
 
 ---
 
 ## Highlighted Capabilities
 
-- **Rust + Tauri v2 Native Engine**
+- **Native Mach & Unified Log Engine**
 - **~4.8 MB Binary & <5ms Cold Seed**
 - **macOS & iOS Native Parity**
 - **5-Channel Unified Log Explorer**
@@ -35,7 +35,7 @@ EventMon v2.5.0 upgrades to a unified Rust + Tauri v2 native engine across macOS
 - **1-Click Process Isolation**
 - **Saved Custom Filter Views**
 - **Visual Widget Gallery**
-- **12 Event Card & Graph Styles**
+- **8 Event Card & Graph Styles**
 - **Tabbed Main/Header/Footer Studio**
 - **Magnetic 16pt Desktop Grid Snap**
 - **Menu Bar Builder (EM Icon)**
