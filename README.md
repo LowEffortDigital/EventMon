@@ -14,7 +14,7 @@ EventMon v2.5.0 delivers a high-efficiency native diagnostic architecture across
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 55)
+## What's New in v2.5 (`v2.5.0`, Build 56)
 
 - **Unified Cross-Apple Architecture**: Engineered with a shared native Mach/BSD/POSIX telemetry core targeting both **macOS 14+** and **iOS / iPadOS 16+** from a single high-performance codebase.
 - **Ultra-Lightweight Footprint**: Native release binary (~4.8 MB) with sub-millisecond stream updates, minimal memory footprint, and near-zero idle CPU overhead.
