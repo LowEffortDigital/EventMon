@@ -2,10 +2,11 @@
   "app": "eventmon",
   "name": "EventMon",
   "version": "v2.5.0",
+  "build": 57,
   "tagline": "Native macOS & iOS Unified Log Explorer, Crash Forensics, Correlation Map & Live Event HUD Suite",
-  "short_description": "Native macOS & iOS event viewer and unified log forensics suite (~4.8 MB) with <5ms cold startup, 5 structured OSLog channels, crash/DiagnosticReports inspector, 3-column correlation flow map, Windows Event XML + JSON + CSV export, custom tabbed Main/Header/Footer widget studio, and Low Effort Suite theme sync.",
-  "spotlight_description": "EventMon v2.5.0 delivers a high-efficiency native diagnostic architecture across macOS and iOS\u2014combining a ~4.8 MB native binary and <5ms cold seed with 5-channel macOS Unified Log (`log show`) + DiagnosticReports `.ips`/`.crash` forensics, 3-column Process -> Subsystem -> Severity correlation maps, Windows Event XML & JSON inspectors, saved filter views, and full custom desktop HUD studio parity (tabbed Main/Header/Footer designer, 8 card graph styles, magnetic 16pt desktop grid snapping, Dock-free accessory mode, and Low Effort Suite theme sync).",
-  "catalog_description": "Native macOS & iOS event explorer (~4.8 MB footprint) with 5-channel Unified Log & crash report forensics, 3-column correlation flow maps, Windows Event XML + JSON + CSV export, saved custom filter views, tabbed Main/Header/Footer desktop HUD studio, magnetic desktop grid snapping, and Low Effort Suite theme sync.",
+  "short_description": "Native macOS & iOS event viewer and unified log forensics suite (~4.8 MB) with <5ms cold startup, 5 structured OSLog channels, crash/DiagnosticReports inspector, 3-column correlation flow map, Windows Event XML + JSON + CSV export, custom tabbed Main/Header/Footer widget studio, and 11 studio themes.",
+  "spotlight_description": "EventMon v2.5.0 delivers a high-efficiency native diagnostic architecture across macOS and iOS\u2014combining a ~4.8 MB native binary and <5ms cold seed with 5-channel macOS Unified Log (`log show`) + DiagnosticReports `.ips`/`.crash` forensics, 3-column Process -> Subsystem -> Severity correlation maps, Windows Event XML & JSON inspectors, saved filter views, and full custom desktop HUD studio parity (tabbed Main/Header/Footer designer, 8 card graph styles, magnetic 16pt desktop grid snapping, Dock-free accessory mode, and 11 Studio Themes).",
+  "catalog_description": "Native macOS & iOS event explorer (~4.8 MB footprint) with 5-channel Unified Log & crash report forensics, 3-column correlation flow maps, Windows Event XML + JSON + CSV export, saved custom filter views, tabbed Main/Header/Footer desktop HUD studio, magnetic desktop grid snapping, and 11 studio themes.",
   "spotlight_chips": [
     "Native Mach & Unified Log Engine",
     "~4.8 MB Binary & <5ms Cold Seed",
@@ -21,7 +22,7 @@
     "Tabbed Main/Header/Footer Studio",
     "Magnetic 16pt Desktop Grid Snap",
     "Menu Bar Builder (EM Icon)",
-    "Low Effort Suite Theme Sync",
+    "11 Studio Color Themes",
     "Zero External Telemetry"
   ],
   "catalog_chips": [
@@ -39,7 +40,7 @@
     "Tabbed Main/Header/Footer studio",
     "Live event & security HUDs",
     "EM monogram menu bar",
-    "9 studio themes & sync",
+    "11 studio themes & custom accents",
     "Zero external telemetry"
   ],
   "repo_url": "https://github.com/LowEffortDigital/EventMon",
